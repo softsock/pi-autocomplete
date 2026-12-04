@@ -1,6 +1,6 @@
 {
   "name": "@sheethappiness/pi-ghost-autocomplete-linux-x64-gnu",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "SmolLM2 CPU native predictor for Pi",
   "license": "MIT",
   "main": "ghost-native.node",
